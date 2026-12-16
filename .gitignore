@@ -1,0 +1,16 @@
+# Node / React
+node_modules/
+dist/
+
+# .NET
+bin/
+obj/
+
+# Editors and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
